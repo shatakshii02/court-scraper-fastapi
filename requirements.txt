@@ -1,0 +1,15 @@
+google-api-python-client
+google-auth
+google-auth-oauthlib
+fastapi
+uvicorn
+sqlalchemy
+requests
+beautifulsoup4
+pydantic
+weasyprint
+pypdf
+python-dotenv
+playwright
+jinja2          
+python-multipart
